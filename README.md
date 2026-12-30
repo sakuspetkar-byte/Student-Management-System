@@ -1,8 +1,9 @@
 # Student-Management-System
+
 ## Stake Holder Identification
+
 | Sr. No. | Stakeholder | Role | Responsibility |
 |---|---|---|---|
-
 | 1 | Student | System User | View profile, attendance and marks |
 | 2 | Teacher | Academic User | Mark attendance and enter marks |
 | 3 | Admin | System Administrator | Manage student and teacher records |
